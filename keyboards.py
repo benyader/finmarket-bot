@@ -13,7 +13,8 @@ def get_main_keyboard(lang: str = LANG_RU) -> ReplyKeyboardMarkup:
     return ReplyKeyboardMarkup(
         keyboard=[
             [KeyboardButton(text=lb["crypto"]),    KeyboardButton(text=lb["stocks"])],
-            [KeyboardButton(text=lb["top_ideas"]), KeyboardButton(text=lb["news"])],
+            [KeyboardButton(text=lb["top_ideas"]),    KeyboardButton(text=lb["news"])],
+            [KeyboardButton(text=lb["ai_assistant"])],
             [KeyboardButton(text=lb["help"])],
         ],
         resize_keyboard=True
@@ -46,6 +47,16 @@ def get_stock_keyboard(lang: str = LANG_RU) -> ReplyKeyboardMarkup:
             [KeyboardButton(text="GOOGL"), KeyboardButton(text="AMZN")],
             [KeyboardButton(text="NFLX"),  KeyboardButton(text="COIN")],
             [KeyboardButton(text=lb["analyze_stock"])],
+            [KeyboardButton(text=lb["back"])],
+        ],
+        resize_keyboard=True
+    )
+
+
+def get_ai_keyboard(lang: str = LANG_RU) -> ReplyKeyboardMarkup:
+    lb = LABELS[lang]
+    return ReplyKeyboardMarkup(
+        keyboard=[
             [KeyboardButton(text=lb["back"])],
         ],
         resize_keyboard=True

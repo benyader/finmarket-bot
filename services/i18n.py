@@ -12,6 +12,7 @@ LABELS = {
         "stocks":        "📈 Акции",
         "top_ideas":     "🔥 Top Ideas",
         "news":          "📰 Новости",
+        "ai_assistant":  "🤖 ИИ-ассистент",
         "help":          "❓ Помощь",
         "back":          "⬅️ Главное меню",
         "analyze":       "📊 Analyze Coin",
@@ -22,6 +23,7 @@ LABELS = {
         "stocks":        "📈 Stocks",
         "top_ideas":     "🔥 Top Ideas",
         "news":          "📰 News",
+        "ai_assistant":  "🤖 AI Assistant",
         "help":          "❓ Help",
         "back":          "⬅️ Main Menu",
         "analyze":       "📊 Analyze Coin",
@@ -40,6 +42,7 @@ STRINGS = {
             "📈 Акции — тикеры, цена и анализ\n"
             "🔥 Top Ideas — лучшие идеи по данным\n"
             "📰 Новости — рыночные новости\n"
+            "🤖 ИИ-ассистент — задай вопрос рынку\n"
             "❓ Помощь — почти бесполезная кнопка\n\n"
             "⚠️ Не финансовый совет."
         ),
@@ -79,6 +82,12 @@ STRINGS = {
         "news_impact":            "Влияние",
         "news_why":               "Почему важно",
         "news_error":             "Не смог загрузить новости. Попробуй позже.",
+        "ai_enter":               "🤖 ИИ-ассистент\n\nЗадай финансовый вопрос.\nДля выхода нажми ⬅️ Главное меню.",
+        "ai_thinking":            "⏳ Думаю...",
+        "ai_not_finance":         "Я отвечаю только на финансовые и рыночные вопросы.",
+        "ai_quota_exceeded":      "⚠️ Лимит Gemini закончился. Попробуй позже.",
+        "ai_timeout":             "⏳ Gemini долго не отвечает. Попробуй ещё раз чуть позже.",
+        "ai_error":               "Произошла ошибка. Попробуй ещё раз.",
         "help_text":              (
             "❓ Помощь\n\n"
             "Мы бы помогли, но рынок сам не знает, что делает.\n\n"
@@ -99,6 +108,7 @@ STRINGS = {
             "📈 Stocks — tickers, price and analysis\n"
             "🔥 Top Ideas — best data-based ideas\n"
             "📰 News — market news\n"
+            "🤖 AI Assistant — ask the market a question\n"
             "❓ Help — almost useless button\n\n"
             "⚠️ Not financial advice."
         ),
@@ -138,6 +148,12 @@ STRINGS = {
         "news_impact":            "Impact",
         "news_why":               "Why it matters",
         "news_error":             "Could not load news. Try again later.",
+        "ai_enter":               "🤖 AI Assistant\n\nAsk a finance question.\nPress ⬅️ Main Menu to exit.",
+        "ai_thinking":            "⏳ Thinking...",
+        "ai_not_finance":         "I only answer finance and market-related questions.",
+        "ai_quota_exceeded":      "⚠️ Gemini quota is exhausted. Try again later.",
+        "ai_timeout":             "⏳ Gemini is taking too long to answer. Try again a bit later.",
+        "ai_error":               "An error occurred. Please try again.",
         "help_text":              (
             "❓ Help\n\n"
             "We would help, but the market does not know what it is doing either.\n\n"
