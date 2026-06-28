@@ -1,17 +1,17 @@
 # FinMarket Assistant
 
-Telegram bot for cryptocurrency and stock market analysis.
+Telegram bot providing cryptocurrency prices, stock market information, news, and AI-powered market insights.
 
 ## Features
 
-- Cryptocurrency prices and analysis
-- Stock prices and analysis
-- Market news
-- Top market ideas
-- AI financial assistant powered by Gemini
+- Cryptocurrency market information
+- Stock market information
+- Latest market news
+- AI-powered market insights
+- AI assistant powered by Gemini
 - English / Russian interface
-- Risk and trend comments
-- Financial disclaimer in responses
+- Trend and sentiment overview
+- Educational financial disclaimer
 
 ## Tech Stack
 
@@ -45,6 +45,14 @@ Telegram bot for cryptocurrency and stock market analysis.
 
 ### AI Assistant
 ![AI Assistant](screenshots/AI%20Assistant.jpg)
+
+## Disclaimer
+
+This project is provided for educational and informational purposes only.
+
+It does not provide financial, investment, or trading advice. AI-generated responses, market insights, prices, and news are provided for informational purposes only and should not be interpreted as recommendations to buy, sell, or hold any financial asset.
+
+Always conduct your own research before making financial decisions.
 
 ## Installation
 
